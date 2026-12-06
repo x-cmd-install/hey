@@ -43,13 +43,13 @@
   "body": "## What's Changed\r\n* Added Dockerfile by @jnovack in https://github.com/rakyll/hey/pull/226\r\n* Fix DNS dialup detailed output in print.go by @tstraley in https://github.com/rakyll/hey/pull/207\r\n* Upgrade deps by @chenrui333 in https://github.com/rakyll/hey/pull/178\r\n* Updated User-Agent header logic by @phriscage in https://github.com/rakyll/hey/pull/87\r\n* Introduce CI with GitHub Actions by @rakyll in https://github.com/rakyll/hey/pull/332\r\n\r\n## New Contributors\r\n* @jnovack made their first contribution in https://github.com/rakyll/hey/pull/226\r\n* @tstraley made their first contribution in https://github.com/rakyll/hey/pull/207\r\n* @phriscage made their first contribution in https://github.com/rakyll/hey/pull/87\r\n* @rakyll made their first contribution in https://github.com/rakyll/hey/pull/332\r\n\r\n**Full Changelog**: https://github.com/rakyll/hey/compare/v0.1.4...v0.1.5",
   "reactions": {
     "url": "https://api.github.com/repos/rakyll/hey/releases/275746517/reactions",
-    "total_count": 9,
+    "total_count": 11,
     "+1": 0,
     "-1": 0,
     "laugh": 1,
-    "hooray": 5,
+    "hooray": 6,
     "confused": 0,
-    "heart": 3,
+    "heart": 4,
     "rocket": 0,
     "eyes": 0
   },
