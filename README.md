@@ -45,22 +45,39 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,819 · **Forks**: 1,328 · **Open issues**: 175 · **Contributors**: 40
+- **Stars**: 20,822 · **Forks**: 1,329 · **Open issues**: 175 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 5 · **Merged PRs**: 36 · **Open PRs**: 79 · **Closed issues**: 58 · **Open issues**: 117 · **Commits**: 302
+- **Releases**: 5 · **Merged PRs**: 36 · **Open PRs**: 80 · **Closed issues**: 58 · **Open issues**: 117 · **Commits**: 302
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last60d | 2026-10-07 | 0 | 0 | 4 | 0 | 1 | 0 |
-| 90d | 2026-09-07 | 0 | 0 | 7 | 0 | 1 | 0 |
-| last180d | 2026-06-09 | 0 | 0 | 10 | 0 | 1 | 0 |
-| 360d | 2025-12-11 | 1 | 1 | 14 | 0 | 3 | 14 |
-| last720d | 2024-12-16 | 1 | 1 | 14 | 1 | 6 | 14 |
+| 30d | 2026-11-08 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last60d | 2026-10-09 | 0 | 0 | 4 | 0 | 1 | 0 |
+| 90d | 2026-09-09 | 0 | 0 | 8 | 0 | 1 | 0 |
+| last180d | 2026-06-11 | 0 | 0 | 11 | 0 | 1 | 0 |
+| 360d | 2025-12-13 | 1 | 1 | 15 | 0 | 3 | 14 |
+| last720d | 2024-12-18 | 1 | 1 | 15 | 1 | 6 | 14 |
+
+## Distribution status
+
+Reported by **55** distros on [repology.org](https://repology.org/project/hey). **18** are ✅ on the latest upstream release, **36** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.1.5` | ✅ latest |
+| Debian 14 | `0.1.5` | ✅ latest |
+| Debian 13 | `0.1.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.1.4` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.1.4` | ⚠️ outdated |
+| Homebrew | `0.1.5` | ✅ latest |
+| Nix unstable | `0.1.4` | ⚠️ outdated |
+| Void | `0.1.5` | ✅ latest |
+| Alpine edge | `0.1.5` | ✅ latest |
+| openSUSE Tumbleweed | `0.1.5` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +88,4 @@ Install metadata for hey lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:20:34Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:59:22Z._
