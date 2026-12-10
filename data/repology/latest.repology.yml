@@ -1,29 +1,16 @@
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4+ds-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - devel
-- repo: raspbian_oldstable
+- repo: kali_rolling
   subrepo: main
   srcname: hey
   binnames:
     - hey
+    - golang-github-rakyll-hey-dev
   visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4-2
-  status: outdated
+  version: 0.1.5
+  origversion: 0.1.5-2
+  status: newest
   maintainers:
     - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
+    - arthurbd@debian.org
   categories:
     - misc
 - repo: raspbian_stable
@@ -83,20 +70,6 @@
     - arthurbdiniz@gmail.com
   categories:
     - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - devel
 - repo: alpine_3_18
   subrepo: community
   srcname: hey
@@ -390,7 +363,7 @@
   binname: hey
   visiblename: benchmarks/hey
   version: 0.1.5
-  origversion: 0.1.5_14
+  origversion: 0.1.5_15
   status: newest
   summary: Load-based HTTP benchmarking tool
   maintainers:
@@ -418,21 +391,6 @@
   origversion: null
   status: newest
   summary: HTTP load generator, ApacheBench (ab) replacement
-- repo: kali_rolling
-  subrepo: main
-  srcname: hey
-  binnames:
-    - hey
-    - golang-github-rakyll-hey-dev
-  visiblename: hey
-  version: 0.1.5
-  origversion: 0.1.5-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbd@debian.org
-  categories:
-    - misc
 - repo: liguros_stable
   srcname: app-benchmarks/hey
   visiblename: app-benchmarks/hey
@@ -582,6 +540,48 @@
     - arthurbdiniz@gmail.com
   categories:
     - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - devel
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4+ds-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - devel
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - misc
 - repo: termux
   srcname: hey
   binname: hey
@@ -621,20 +621,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4-2build1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: hey
   binnames:
@@ -645,6 +631,20 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - arthurbdiniz@gmail.com
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4-2build1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
     - arthurbdiniz@gmail.com
   categories:
     - universe/misc
