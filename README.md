@@ -45,7 +45,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 20,852 · **Forks**: 1,331 · **Open issues**: 176 · **Contributors**: 40
+- **Stars**: 20,851 · **Forks**: 1,331 · **Open issues**: 176 · **Contributors**: 40
 
 ## Totals (cumulative)
 
@@ -55,12 +55,29 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 2 | 0 | 2 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 4 | 0 | 2 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 6 | 0 | 2 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 10 | 0 | 2 | 0 |
-| 360d | 2026-01-04 | 1 | 1 | 15 | 0 | 4 | 14 |
-| last720d | 2025-01-09 | 1 | 1 | 15 | 1 | 7 | 14 |
+| 30d | 2026-12-01 | 0 | 0 | 2 | 0 | 2 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 4 | 0 | 2 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 6 | 0 | 2 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 10 | 0 | 2 | 0 |
+| 360d | 2026-01-05 | 1 | 1 | 15 | 0 | 4 | 14 |
+| last720d | 2025-01-10 | 1 | 1 | 15 | 1 | 7 | 14 |
+
+## Distribution status
+
+Reported by **57** distros on [repology.org](https://repology.org/project/hey). **19** are ✅ on the latest upstream release, **36** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.1.5` | ✅ latest |
+| Debian 14 | `0.1.5` | ✅ latest |
+| Debian 13 | `0.1.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.1.4` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.1.4` | ⚠️ outdated |
+| Homebrew | `0.1.5` | ✅ latest |
+| Nix unstable | `0.1.4` | ⚠️ outdated |
+| Void | `0.1.5` | ✅ latest |
+| Alpine edge | `0.1.5` | ✅ latest |
+| openSUSE Tumbleweed | `0.1.5` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +88,4 @@ Install metadata for hey lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:04:28Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:10:51Z._
