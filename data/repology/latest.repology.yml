@@ -1,14 +1,145 @@
-- repo: nix_stable_24_11
+- repo: parrot
+  subrepo: parrot/main
   srcname: hey
+  binnames:
+    - hey
   visiblename: hey
   version: 0.1.4
-  origversion: null
+  origversion: 0.1.4+ds-1
   status: outdated
-  summary: HTTP load generator, ApacheBench (ab) replacement
   maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4+ds-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - devel
+- repo: deepin_25
+  subrepo: community
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4+ds-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: hey
+  binnames:
+    - hey
+    - golang-github-rakyll-hey-dev
+  visiblename: hey
+  version: 0.1.5
+  origversion: 0.1.5-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbd@debian.org
+  categories:
+    - misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4+ds-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - devel
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4+ds-1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbdiniz@gmail.com
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: hey
+  binnames:
+    - hey
+    - golang-github-rakyll-hey-dev
+  visiblename: hey
+  version: 0.1.5
+  origversion: 0.1.5-2
+  status: newest
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - arthurbd@debian.org
+  categories:
+    - misc
 - repo: alpine_3_18
   subrepo: community
   srcname: hey
@@ -33,17 +164,6 @@
   summary: HTTP load generator
   maintainers:
     - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: null
-  status: outdated
-  summary: HTTP load generator, ApacheBench (ab) replacement
-  maintainers:
-    - brightone@protonmail.com
   licenses:
     - Apache-2.0
 - repo: alpine_3_20
@@ -85,6 +205,22 @@
     - michal@polanski.me
   licenses:
     - Apache-2.0
+- repo: opensuse_tumbleweed
+  subrepo: src-oss
+  srcname: hey
+  binnames:
+    - hey
+    - hey-debuginfo
+    - hey-debugsource
+  visiblename: hey
+  version: 0.1.5
+  origversion: 0.1.5-1.8
+  status: newest
+  summary: HTTP load generator, ApacheBench (ab) replacement
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
 - repo: alpine_3_23
   subrepo: community
   srcname: hey
@@ -207,17 +343,6 @@
     - arthurbdiniz@gmail.com
   categories:
     - misc
-- repo: nix_stable_25_11
-  srcname: hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: null
-  status: outdated
-  summary: HTTP load generator, ApacheBench (ab) replacement
-  maintainers:
-    - brightone@protonmail.com
-  licenses:
-    - Apache-2.0
 - repo: debian_12
   subrepo: bookworm/main
   srcname: hey
@@ -276,22 +401,8 @@
     - arthurbd@debian.org
   categories:
     - misc
-- repo: deepin_25
-  subrepo: community
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4+ds-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: pardus_21
+  subrepo: main
   srcname: hey
   binnames:
     - hey
@@ -302,21 +413,6 @@
   maintainers:
     - team+pkg-go@tracker.debian.org
     - arthurbdiniz@gmail.com
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: hey
-  binnames:
-    - hey
-    - golang-github-rakyll-hey-dev
-  visiblename: hey
-  version: 0.1.5
-  origversion: 0.1.5-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbd@debian.org
   categories:
     - misc
 - repo: freebsd
@@ -420,6 +516,39 @@
     - brightone@protonmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_24_11
+  srcname: hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: null
+  status: outdated
+  summary: HTTP load generator, ApacheBench (ab) replacement
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: null
+  status: outdated
+  summary: HTTP load generator, ApacheBench (ab) replacement
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: null
+  status: outdated
+  summary: HTTP load generator, ApacheBench (ab) replacement
+  maintainers:
+    - brightone@protonmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: hey
   visiblename: hey
@@ -453,135 +582,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - Apache-2.0
-- repo: opensuse_tumbleweed
-  subrepo: src-oss
-  srcname: hey
-  binnames:
-    - hey
-    - hey-debuginfo
-    - hey-debugsource
-  visiblename: hey
-  version: 0.1.5
-  origversion: 0.1.5-1.8
-  status: newest
-  summary: HTTP load generator, ApacheBench (ab) replacement
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: pardus_21
-  subrepo: main
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4+ds-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4+ds-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - devel
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4+ds-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - devel
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - misc
-- repo: raspbian_stable
-  subrepo: main
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4+ds-1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: hey
-  binnames:
-    - hey
-    - golang-github-rakyll-hey-dev
-  visiblename: hey
-  version: 0.1.5
-  origversion: 0.1.5-2
-  status: newest
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbd@debian.org
-  categories:
-    - misc
 - repo: termux
   srcname: hey
   binname: hey
@@ -592,6 +592,8 @@
   summary: HTTP load generator, ApacheBench (ab) replacement
   maintainers:
     - gouranga.das.khulna@gmail.com
+  categories:
+    - Networking
 - repo: ubuntu_20_04
   subrepo: focal/universe
   srcname: hey
@@ -621,20 +623,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: hey
-  binnames:
-    - hey
-  visiblename: hey
-  version: 0.1.4
-  origversion: 0.1.4-2build1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - arthurbdiniz@gmail.com
-  categories:
-    - universe/misc
-- repo: ubuntu_24_04
   subrepo: noble-updates/universe
   srcname: hey
   binnames:
@@ -645,6 +633,20 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - arthurbdiniz@gmail.com
+  categories:
+    - universe/misc
+- repo: ubuntu_24_04
+  subrepo: noble/universe
+  srcname: hey
+  binnames:
+    - hey
+  visiblename: hey
+  version: 0.1.4
+  origversion: 0.1.4-2build1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
     - arthurbdiniz@gmail.com
   categories:
     - universe/misc
@@ -719,6 +721,30 @@
     - arthurbd@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: hey-bin
+  binname: hey-bin
+  visiblename: hey-bin
+  version: 0.1.5
+  origversion: 0.1.5-1
+  status: newest
+  summary: HTTP load generator, ApacheBench (ab) replacement
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: hey-git
+  binname: hey-git
+  visiblename: hey-git
+  version: 0.1.4.r5.g8985827
+  origversion: 0.1.4.r5.g8985827-1
+  status: rolling
+  summary: HTTP load generator, ApacheBench (ab) replacement
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - Apache
 - repo: void_x86_64
   subrepo: x86_64
   srcname: hey
